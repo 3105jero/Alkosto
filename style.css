@@ -1,0 +1,88 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Franja azul oscura */
+.top-nav {
+    background-color: #004a99;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 30px;
+}
+
+/* Logo */
+.top-left img {
+    height: 38px;
+}
+
+/* Buscador */
+.search {
+    display: flex;
+    width: 45%;
+}
+
+.search input {
+    width: 100%;
+    padding: 9px;
+    border: none;
+    outline: none;
+    border-radius: 4px 0 0 4px;
+}
+
+.search button {
+    padding: 9px 15px;
+    border: none;
+    background-color: #ffcc00;
+    cursor: pointer;
+    border-radius: 0 4px 4px 0;
+}
+
+/* Derecha */
+.top-right a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+/* Categorías */
+.category-nav {
+    background-color: #0072ce;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 10px 0;
+}
+
+.category-nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-size: 14px;
+}
+
+.category-nav a:hover {
+    text-decoration: underline;
+}
+.fondo1 img{
+    size:100%;
+    width: 100%;
+
+}
+
+.seccion1{
+    display: grid;
+    grid-template-columns: repeat(12,1fr);
+    background-image: url(./imgAlkosto/ak-bg-bigtop.webp);
+}
+
+.seccion1 li img{
+    background-color: white;
+    border-radius: 5px;
+
+
+}
